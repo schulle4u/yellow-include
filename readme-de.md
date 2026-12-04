@@ -24,7 +24,7 @@ Hier ist eine Beispiel-Blogseite mit Autorenprofil:
 ---
 Title: Blog-Beispielseite
 Published: 2020-04-07
-Author: Datenstrom
+Author: Yellow
 Layout: blog
 Tag: Beispiel
 ---
@@ -32,18 +32,16 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor 
 
 Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna pizza. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
-[include profile-datenstrom]
+[include profile-yellow]
 ```
 
-Hier ist eine Beispielseite `content/shared/profile-datenstrom.md`: 
+Hier ist eine Beispielseite `content/shared/profile-yellow.md`: 
 
 ```
 ---
-Title: profile-datenstrom
+Title: profile-yellow
 ---
-## Über Datenstrom
+## Über Yellow
 
-Datenstrom ist ein Technologiehersteller aus Schweden. [Mehr erfahren](https://datenstrom.se). 
+Yellow ist für Menschen die kleine Webseiten machen. [Mehr erfahren](https://github.com/annaesvensson/yellow). 
 ```
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).

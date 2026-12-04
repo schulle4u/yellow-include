@@ -24,7 +24,7 @@ Here is an example blog page with included author profile:
 ---
 Title: Blog example page
 Published: 2020-04-07
-Author: Datenstrom
+Author: Yellow
 Layout: blog
 Tag: Example
 ---
@@ -32,18 +32,16 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor 
 
 Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna pizza. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
-[include profile-datenstrom]
+[include profile-yellow]
 ```
 
-Here is an example page `content/shared/profile-datenstrom.md`: 
+Here is an example page `content/shared/profile-yellow.md`: 
 
 ```
 ---
-Title: profile-datenstrom
+Title: profile-yellow
 ---
-## About Datenstrom
+## About Yellow
 
-Datenstrom is a technology manufacturer from Sweden. [Learn more](https://datenstrom.se). 
+Yellow is for people who make small websites. [Learn more](https://github.com/annaesvensson/yellow). 
 ```
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).

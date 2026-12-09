@@ -1,6 +1,6 @@
 # Include 1.0.1
 
-Geteilte Seiten einbinden. Entwickelt von Steffen Schultz.
+Geteilte Seiten einbinden. Erweiterung für Yellow. Entwickelt von Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 

@@ -1,6 +1,6 @@
 # Include 1.0.1
 
-Include shared pages. Developed by Steffen Schultz.
+Include shared pages. Extension for Yellow. Developed by Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
